@@ -15,7 +15,7 @@
 <h2> User Story </h2>
 
 <h6>EN</h6>
-<p>As a "fan" who wants to stay inspired by Kanye West's "inspirational quotes", I want to be able to view all the quotes in a list, even when my internet connection is unstable or non-existent. When I click on a quote, I want to be redirected to a detail page where the quote is displayed. I also want to be notified of my online/offline status, so that I can have a smooth experience.</p>
+<p>As a "fan" who wants to stay inspired by Kanye West's "inspirational quotes", I want to be able to view all the quotes in a list, even when my internet connection is unstable or non-existent. When I click on a quote, I want to be redirected to a detail page where the quote is displayed. I also want to be notified of my online / offline status, so that I can have a smooth experience.</p>
 
 <br>
 
